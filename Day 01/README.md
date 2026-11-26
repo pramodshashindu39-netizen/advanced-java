@@ -1,6 +1,6 @@
 # ☕ Advanced Java
 
-Welcome to my **Advanced Java** coursework repository! This directory tracks my daily progress, lecture notes, code examples, and practical exercises as I master enterprise-level Java development.
+This folder contains my lecture notes and code examples from **Day 01 of Advanced Java**, focusing on Java's Exception Handling mechanisms, JVM behavior, exception hierarchy, and best practices for building resilient applications.
 
 ---
 
