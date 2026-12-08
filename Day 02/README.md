@@ -41,4 +41,4 @@ This folder contains my lecture notes and code examples from **Day 02 of Advance
 
 ## 🛠️ Tech Stack & Tools
 * **Language:** Java
-* **IDE:** IntelliJ IDEA
+* **Tools:** Geany 
